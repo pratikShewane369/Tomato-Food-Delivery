@@ -8,9 +8,9 @@ import Orders from "./pages/Orders/Orders";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Login from "./components/Login/Login";
-
+// https://food-delivery-backend-5b6g.onrender.com
 const App = () => {
-  const url = "https://food-delivery-backend-5b6g.onrender.com";
+  const url = "http://localhost:4000";
   return (
     <div>
       <ToastContainer />
